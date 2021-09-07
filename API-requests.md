@@ -83,3 +83,85 @@ Context gives you overall information about the widget, where it is located and 
     }
 }
 ```
+
+# Getting the JWT
+
+`api.getJWT();`
+
+Gets the JWT for the widget if the widget has attached scopes refreshes the JWT automatically if needed. Call this always before utilising the JWT because the JWT will expire and the user may idle on the page before interacting with your widget. 
+
+# Widget content
+
+`api.getContent();`
+
+Gets the content for the widget. Content is not specific to the widget, but to the context. As an example, if this widget is added to a page in 2 places, widget will have own content for both places.
+
+Important note:
+Everything in the content is indexed in the Happeo search. So when you set this content (see below), note that you should consider this when making decisions on the data structure.
+
+```
+{
+  content: string,
+  configuration: [{
+    objects-with-any-properties: string (!! only string will work here !!)
+  }]
+}
+```
+
+
+`api.setContent();`
+
+Sets string content to widget. This is the primary way of storing data in this widget. Data is stored in Happeo's servers.
+
+Important note:
+Everything in the content is indexed in the Happeo search. So when you set this content, note that you should consider this when making decisions on the data structure.
+
+`api.getSettings();`
+
+Gets the settings for this widget. These may include things like background color, font sizes or other things you want the user to configure.
+
+The settings object is always a simple key - value object with no nested structures. If you want nested structures, then you need to stringify the value.
+
+`api.setSettings();`
+
+Sets settings for this widget. This can be useful if you want to save some properties in the settings object and not in the content.
+
+`api.declareSettings();`
+
+Creates new settings that are shown to the user in the Happeo UI. This allowes a seamless experience for the user where they can fill in overall configrutations for this widget.
+
+The function takes in the settings object and a callback. The callback is returned on init, with the existing settings and on every settings change.
+
+Settings object structure and example:
+
+```
+[
+  {
+    placeholder: "Text placeholder",
+    key: "uniqueStringKey",
+    value: "defaultValue",
+    type: "color",
+  },
+  {
+    placeholder: "Another setting",
+    key: "anotherUniqueKey",
+    value: "this is text",
+    type: "text",
+  },
+]
+```
+
+`api.uploadImage(input: UploadInput);`
+
+Upload images to Happeo CDN with current user's credentials.
+
+```
+interface UploadInput {
+  files: FileList;
+  channelId: string;
+  startUpload: (entry: UploadEntry) => void;
+  updateUploadProgress: (entry: UploadEntry) => void;
+  onUploadError: (id: string, error: Error) => void;
+  chooseDestinationDirectory: () => Promise<{ file: File }>;
+}
+```
