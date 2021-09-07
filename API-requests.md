@@ -99,15 +99,8 @@ Gets the content for the widget. Content is not specific to the widget, but to t
 Important note:
 Everything in the content is indexed in the Happeo search. So when you set this content (see below), note that you should consider this when making decisions on the data structure.
 
-```
-{
-  content: string,
-  configuration: [{
-    objects-with-any-properties: string (!! only string will work here !!)
-  }]
-}
-```
 
+# Setting the content
 
 `api.setContent();`
 
@@ -116,15 +109,33 @@ Sets string content to widget. This is the primary way of storing data in this w
 Important note:
 Everything in the content is indexed in the Happeo search. So when you set this content, note that you should consider this when making decisions on the data structure.
 
+# Getting the widget settings
+
 `api.getSettings();`
 
 Gets the settings for this widget. These may include things like background color, font sizes or other things you want the user to configure.
 
 The settings object is always a simple key - value object with no nested structures. If you want nested structures, then you need to stringify the value.
 
+```
+{
+  mySetting: "this is a setting",
+  stringifiedJson: "{1:2}"
+}
+```
+
+# Setting widget settings
+
 `api.setSettings();`
 
-Sets settings for this widget. This can be useful if you want to save some properties in the settings object and not in the content.
+Sets settings for this widget. This can be useful if you want to save some properties in the settings object and not in the content. The settings object is always a simple key - value object with no nested structures. If you want nested structures, then you need to stringify the value.
+
+```
+{
+  mySetting: "this is a setting",
+  stringifiedJson: "{1:2}"
+}
+```
 
 `api.declareSettings();`
 
