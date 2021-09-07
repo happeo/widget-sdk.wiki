@@ -48,3 +48,38 @@ Returns the full current user who is viewing this widget. This includes user dat
   }
 }
 ```
+
+# Context
+
+`api.getContext();`
+
+Context gives you overall information about the widget, where it is located and rendered.
+
+```
+{
+    userId: "123",
+    organisationId: "223",
+    mode: "edit",
+    token: "adadadad",
+    scopedData: {
+        user: {
+            id: "123",
+            primaryEmail: "example@example.com"
+        },
+        organisation: {
+            id: "223"
+        }
+    },
+    context: {
+        hostname: "app.happeo.com",
+        href: "https://app.happeo.com/...",
+        pathname: "/pages/..."
+    },
+    location: {
+        channelId: "333",
+        pageId: "111",
+        pageGroupId: "223",
+        localWidgetId: "3443"
+    }
+}
+```
