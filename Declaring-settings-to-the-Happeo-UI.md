@@ -55,13 +55,13 @@ type `paragraph`
 
 Displays a paragraph type picker to the user. **Note this is not a text field**, but a selector to select either "h1", "h2", "h3", "p".
 
-Text
+## Text
 
 type `text`
 
 Displays a simple text field to the user.
 
-Toggle
+## Toggle
 
 type `toggle`
 
@@ -82,7 +82,7 @@ Example:
   }
 ```
 
-Upload
+## Upload
 
 type `upload`
 
@@ -99,7 +99,7 @@ Displays an image upload for the user. Can be used with prop `enableCropping` -b
   }
 ```
 
-Url
+## Url
 
 type: `url`
 
