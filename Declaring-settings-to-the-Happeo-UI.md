@@ -3,7 +3,7 @@ With the declareSettings endpoint, you can declare new items to the Happeo pages
 # Widget setting types
 
 Possible setting types are:
-"checkbox", "color", "dropdown", "help-link", "number", "paragraph", "text", "toggle", "upload", "url".
+"checkbox", "color", "dropdown", "help-link", "number", "text", "toggle", "upload", "url".
 
 ## Checkbox
 
@@ -58,12 +58,6 @@ type `number`
 Displays a number selector to the user. Can include `minValue` and `maxValue`.
 
 ![number](https://github.com/happeo/widgets-sdk/blob/main/documentation/images/number.png?raw=true)
-
-## Paragraph
-
-type `paragraph`
-
-Displays a paragraph type picker to the user. **Note this is not a text field**, but a selector to select either "h1", "h2", "h3", "p".
 
 ## Text
 
@@ -120,3 +114,5 @@ Displays an image upload for the user. Can be used with prop `enableCropping` -b
 type: `url`
 
 Displays a url field to the user.
+
+![url](https://github.com/happeo/widgets-sdk/blob/main/documentation/images/url.png?raw=true)
