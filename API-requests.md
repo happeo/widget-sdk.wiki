@@ -8,7 +8,7 @@ Initialises the SDK. Requires string `uniqueId` as the parameter. Note that the 
 
 `api.getCurrentUser();`
 
-Returns the full current user who is viewing this widget. This includes user data and organisation data.
+Returns the full current user who is viewing this widget. This includes user data and organisation data. Important, object keys may be `null` so remember to do falsy checks.
 
 ```
 {
