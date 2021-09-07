@@ -49,7 +49,7 @@ type `number`
 
 Displays a number selector to the user. Can include `minValue` and `maxValue`.
 
-# Paragraph
+## Paragraph
 
 type `paragraph`
 
@@ -70,15 +70,15 @@ Example:
 
 ```
 {
-    placeholder: "Dropdown",
-    key: "myDropdown",
+    placeholder: "Toggle",
+    key: "myToggle",
     options: [
         {
             label: "Select 123",
             value: 123
         }
     ],
-    type: "dropdown",
+    type: "toggle",
   }
 ```
 
