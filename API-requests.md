@@ -200,7 +200,7 @@ Sets settings for this widget. This can be useful if you want to save some prope
 
 `api.declareSettings();`
 
-Creates new settings that are shown to the user in the Happeo UI. This allowes a seamless experience for the user where they can fill in overall configrutations for this widget.
+Creates new settings that are shown to the user in the Happeo UI. This allows a seamless experience for the user where they can fill in overall configurations for this widget.
 
 The function takes in the settings object and a callback. The callback is returned on init, with the existing settings and on every settings change. The callback always returns the full widget settings object.
 
