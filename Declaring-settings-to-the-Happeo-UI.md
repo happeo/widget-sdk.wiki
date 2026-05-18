@@ -128,19 +128,14 @@ Example:
 
 type `toggle`
 
-Displays radio buttons to the user. Requires key `options` with `label` and `value`.
+Displays radio buttons to the user. 
 Example:
 
 ```
 {
     placeholder: "Toggle",
     key: "myToggle",
-    options: [
-        {
-            label: "Select 123",
-            value: 123
-        }
-    ],
+    value: true,
     type: "toggle",
   }
 ```
